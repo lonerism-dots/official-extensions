@@ -1,0 +1,10 @@
+id = "rose-pine-dawn"
+type = "theme"
+name = "Rosé Pine Dawn"
+author = "Rosé Pine"
+description = "All natural pine, faux fur and a bit of soho vibes for the classy minimalist."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []

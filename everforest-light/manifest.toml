@@ -1,0 +1,10 @@
+id = "everforest-light"
+type = "theme"
+name = "Everforest Light"
+author = "sainnhe"
+description = "Comfortable and pleasant color scheme."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []

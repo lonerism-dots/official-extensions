@@ -1,0 +1,10 @@
+id = "dracula"
+type = "theme"
+name = "Dracula"
+author = "Dracula Theme"
+description = "One theme. All platforms."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []

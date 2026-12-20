@@ -1,0 +1,10 @@
+id = "kanagawa-lotus"
+type = "theme"
+name = "Kanagawa Lotus"
+author = "Tommaso Laurenzi"
+description = "Inspired by the colors of the famous painting by Katsushika Hokusai."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []

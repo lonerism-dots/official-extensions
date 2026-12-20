@@ -1,0 +1,10 @@
+[colors]
+background = "#fbf1c7"
+foreground = "#3c3836"
+foregroundDim = "#7c6f64"
+
+accent = "#af3a03"
+accentForeground = "#fbf1c7"
+
+error = "#9d0006"
+errorForeground = "#fbf1c7"

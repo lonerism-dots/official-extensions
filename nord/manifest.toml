@@ -1,0 +1,10 @@
+id = "nord"
+type = "theme"
+name = "Nord"
+author = "Sven Greb"
+description = "An arctic, north-bluish color palette."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []

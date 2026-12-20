@@ -1,0 +1,10 @@
+id = "solarized-light"
+type = "theme"
+name = "Solarized Light"
+author = "Ethan Schoonover"
+description = "Precision color scheme with both dark and light modes."
+schemaVersion = 1
+
+[theme]
+templates = ["lonerism.toml.tpl"]
+scripts = []
