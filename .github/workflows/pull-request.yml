@@ -1,0 +1,12 @@
+name: Check pull request
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  title:
+    uses: lonerism-dots/.github/.github/workflows/check-title.yml@master

@@ -1,0 +1,21 @@
+version = 1
+
+[checks.manifests]
+description = "Check extension manifests and declared resources"
+command = "python3 -B .ci/check_manifests.py"
+
+[checks.workflows]
+description = "Check GitHub workflows"
+command = '''
+if [[ "${GITHUB_ACTIONS:-}" == true ]]; then
+    go run github.com/rhysd/actionlint/cmd/actionlint@v1.7.12
+else
+    actionlint
+fi
+'''
+paths = [".github/workflows/**"]
+
+[tests.manifests]
+description = "Test the extension manifest validator"
+command = "PYTHONPATH=.ci python3 -B -m unittest discover -s .ci/tests"
+paths = [".ci/**"]
