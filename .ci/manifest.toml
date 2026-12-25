@@ -1,10 +1,15 @@
-version = 1
+version = 2
 
-[checks.manifests]
+[manifests-check]
 description = "Check extension manifests and declared resources"
 command = "python3 -B .ci/check_manifests.py"
 
-[checks.workflows]
+[manifests-test]
+description = "Test the extension manifest validator"
+command = "PYTHONPATH=.ci python3 -B -m unittest discover -s .ci/tests"
+paths = [".ci/**"]
+
+[workflows-lint]
 description = "Check GitHub workflows"
 command = '''
 if [[ "${GITHUB_ACTIONS:-}" == true ]]; then
@@ -14,8 +19,3 @@ else
 fi
 '''
 paths = [".github/workflows/**"]
-
-[tests.manifests]
-description = "Test the extension manifest validator"
-command = "PYTHONPATH=.ci python3 -B -m unittest discover -s .ci/tests"
-paths = [".ci/**"]
